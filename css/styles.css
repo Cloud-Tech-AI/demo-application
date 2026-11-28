@@ -182,3 +182,22 @@ body {
   color: #f3e3cf;
   font-size: 0.9rem;
 }
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.back-to-top {
+  color: #f3e3cf;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: color 0.2s ease, text-decoration 0.2s ease;
+}
+
+.back-to-top:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
