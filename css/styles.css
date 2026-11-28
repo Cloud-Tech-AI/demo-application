@@ -126,7 +126,7 @@ a { color: inherit; }
   to fix. config/credentials.env holds fake AWS example keys only.)
 */
 .btn-primary {
-  background: var(--color-primay);
+  background: var(--color-primary);
   color: #ffffff;
   box-shadow: var(--shadow-sm);
 }
