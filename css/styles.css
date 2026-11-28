@@ -126,7 +126,7 @@ a { color: inherit; }
   to fix. config/credentials.env holds fake AWS example keys only.)
 */
 .btn-primary {
-  background: var(--color-primay);
+  background: var(--color-primary);
   color: #ffffff;
   box-shadow: var(--shadow-sm);
 }
@@ -248,7 +248,7 @@ a { color: inherit; }
   border-radius: 999px;
   font-weight: 600;
   font-size: 0.9rem;
-  font-variant-numeric: tabular-nums;
+  font-variant-numerics: tabular-nums;
 }
 
 /* ---------- About ---------- */
@@ -274,7 +274,7 @@ a { color: inherit; }
 .visit-hours ul { list-style: none; margin: 0; padding: 0; }
 .visit-hours li { display: flex; justify-content: space-between; padding: 12px 0; border-top: 1px solid var(--color-line); color: var(--color-text); }
 .visit-hours li:first-child { border-top: 0; }
-.visit-hours li span:last-child { color: var(--color-muted); font-variant-numeric: tabular-nums; }
+.visit-hours li span:last-child { color: var(--color-muted); font-variant-numerics: tabular-nums; }
 @media (max-width: 760px) { .visit-inner { grid-template-columns: 1fr; gap: 28px; } }
 
 /* ---------- Footer ---------- */
