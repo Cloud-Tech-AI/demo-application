@@ -1,16 +1,16 @@
 /**
- * Brew & Bean Coffee Shop Application
+ * Tapri — Roadside Chai & Snacks
  *
- * Renders the coffee menu on the landing page from a simple array.
+ * Renders the menu on the landing page from a simple array.
  */
 
 const MENU_ITEMS = [
-  { emoji: "☕", name: "Flat White", description: "Double ristretto, silky steamed milk.", price: "₹220" },
-  { emoji: "🥐", name: "Butter Croissant", description: "Laminated in-house, baked at 6am.", price: "₹180" },
-  { emoji: "🧊", name: "Cold Brew", description: "Steeped 18 hours, served over ice.", price: "₹240" },
-  { emoji: "🍫", name: "Mocha", description: "Espresso, dark chocolate, steamed milk.", price: "₹260" },
-  { emoji: "🍪", name: "Sea-Salt Cookie", description: "Brown butter, 70% dark chocolate.", price: "₹120" },
-  { emoji: "🍵", name: "Masala Chai", description: "Whole spices, simmered the slow way.", price: "₹150" },
+  { emoji: "🫖", name: "Kulhad Masala Chai", description: "Assam CTC, fresh ginger & cardamom, in a clay kulhad.", price: "₹30" },
+  { emoji: "🥛", name: "Cutting Chai", description: "Half-glass, extra kadak — the station classic.", price: "₹15" },
+  { emoji: "🫚", name: "Adrak Chai", description: "Pounded ginger, boiled slow, no shortcuts.", price: "₹20" },
+  { emoji: "🍞", name: "Bun Maska", description: "Soft bun, cold Amul butter, sugar crystals.", price: "₹40" },
+  { emoji: "🥟", name: "Samosa", description: "Spiced potato, flaky crust, green chutney.", price: "₹25" },
+  { emoji: "🍟", name: "Vada Pav", description: "Batata vada, garlic chutney, toasted pav.", price: "₹35" },
 ];
 
 function renderMenu() {
