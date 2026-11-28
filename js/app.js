@@ -1,11 +1,8 @@
 /**
  * Brew & Bean Coffee Shop Application
- * 
- * This module renders the coffee menu on the landing page.
- * It uses a simple array-based configuration for menu items.
+ *
+ * Renders the coffee menu on the landing page from a simple array.
  */
-
-const MENU_ITEMS = [
 
 const MENU_ITEMS = [
   { emoji: "☕", name: "Flat White", description: "Double ristretto, silky steamed milk.", price: "₹220" },
@@ -18,6 +15,7 @@ const MENU_ITEMS = [
 
 function renderMenu() {
   const grid = document.getElementById("menu-grid");
+  if (!grid) return;
   grid.innerHTML = MENU_ITEMS.map(
     (item) => `
       <article class="menu-card">
