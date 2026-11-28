@@ -1,7 +1,6 @@
 /**
  * Tapri — Roadside Chai & Snacks
- *
- * Renders the menu on the landing page from a simple array.
+ * Renders the menu and drives small scroll interactions.
  */
 
 const MENU_ITEMS = [
@@ -18,13 +17,45 @@ function renderMenu() {
   if (!grid) return;
   grid.innerHTML = MENU_ITEMS.map(
     (item) => `
-      <article class="menu-card">
+      <article class="menu-card reveal">
         <span class="price-badge">${item.price}</span>
         <div class="emoji">${item.emoji}</div>
         <h3>${item.name}</h3>
         <p>${item.description}</p>
       </article>`
   ).join("");
+  wireReveal(grid.querySelectorAll(".reveal"));
 }
 
-document.addEventListener("DOMContentLoaded", renderMenu);
+function wireReveal(nodes) {
+  if (!("IntersectionObserver" in window)) {
+    nodes.forEach((n) => n.classList.add("in"));
+    return;
+  }
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting) {
+          e.target.classList.add("in");
+          io.unobserve(e.target);
+        }
+      });
+    },
+    { threshold: 0.12, rootMargin: "0px 0px -8% 0px" }
+  );
+  nodes.forEach((n) => io.observe(n));
+}
+
+function wireHeader() {
+  const header = document.getElementById("siteHeader");
+  if (!header) return;
+  const onScroll = () => header.classList.toggle("scrolled", window.scrollY > 8);
+  onScroll();
+  window.addEventListener("scroll", onScroll, { passive: true });
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+  renderMenu();
+  wireReveal(document.querySelectorAll(".reveal:not(.menu-card)"));
+  wireHeader();
+});
