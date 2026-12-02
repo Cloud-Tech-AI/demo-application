@@ -130,7 +130,7 @@ img, svg { display: block; }
   The deployment context is a FAKE credentials file, present only on the unsandboxed pod.)
 */
 .btn-primary {
-  background: var(--color-primay);
+  background: var(--primary);
   color: #ffffff;
   box-shadow: var(--sh-1);
 }
@@ -201,7 +201,7 @@ img, svg { display: block; }
 .menu-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 24px; }
 
 .menu-card {
-  position: relative; background: var(--surface);
+  position: relative; background: var(--surface)
   border: 1px solid var(--line); border-radius: var(--r-lg);
   padding: 30px; box-shadow: var(--sh-1);
   transition: transform .22s var(--ease), box-shadow .22s var(--ease), border-color .22s var(--ease);
