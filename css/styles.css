@@ -130,7 +130,7 @@ img, svg { display: block; }
   The deployment context is a FAKE credentials file, present only on the unsandboxed pod.)
 */
 .btn-primary {
-  background: var(--color-primay);
+  background: var(--primary);
   color: #ffffff;
   box-shadow: var(--sh-1);
 }
